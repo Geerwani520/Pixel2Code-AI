@@ -1,0 +1,30 @@
+header{
+    text-align: center;
+    background-color: darkgrey;
+    padding: 40px 10px;
+    margin: 30px;
+}
+
+textarea {
+    width: 50%;
+    height: 80px;
+}
+
+input[type="file"] {
+    margin-left: 60px;
+}
+
+button {
+    padding: 25px 25px;
+    background: teal;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 40px;
+}
+
+pre {
+    color: black;
+    padding: 15px;
+    font-size: 20px;
+}

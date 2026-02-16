@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image to Code Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <center>
+    <header>
+    <h1>Pixel2Code AI</h1>
+    <br>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" accept="image/*" required style="font-size: 20px;">
+        <br><br><br>
+        <button type="submit">Generate Code</button>
+    </form>
+    </header>
+
+    {% if error %}
+      <p style="color:red">{{ error }}</p>
+    {% endif %}
+
+    {% if code %}
+      <h2>Generated Code:</h2>
+      <pre>{{ code }}</pre>
+    {% endif %}
+  </center>
+</body>
+</html>
